@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DEVLENS — Developer Snapshot</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <h1>DEVLENS</h1>
+        <p class="tagline">A focused lens into a developer’s GitHub identity</p>
+      </header>
+
+      <!-- Search Section -->
+      <section class="search-section">
+        <input
+          type="text"
+          id="usernameInput"
+          placeholder="Enter GitHub username (e.g., octocat)"
+          autofocus
+        />
+        <button id="searchBtn">Search</button>
+      </section>
+
+      <!-- State Messages -->
+      <section id="stateMessage" class="state-message">
+        Enter a GitHub username to explore their developer snapshot.
+      </section>
+
+      <!-- Skeleton Loading -->
+      <main id="skeleton" class="result hidden" style="display: none">
+        <div class="card skeleton" style="height: 140px"></div>
+        <div class="card skeleton" style="height: 120px"></div>
+        <div class="card skeleton" style="height: 360px"></div>
+      </main>
+
+      <!-- Result Section -->
+      <main id="result" class="result hidden">
+        <section id="profileCard" class="card profile-card"></section>
+        <section id="dnaCard" class="card dna-card"></section>
+        <section class="card chart-card">
+          <canvas id="langChart"></canvas>
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
